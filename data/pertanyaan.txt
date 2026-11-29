@@ -1,0 +1,170 @@
+# kode;tahap;kode induk;teks
+# tahap 1 = kegiatan Tes Minat (induk = kode bidang)
+# tahap 2 = kepribadian (induk = huruf R, I, A, S, E, atau C)
+# tahap 3 = peminatan (induk = kode peminatan)
+# tahap 4 = pendalaman jurusan (induk = kode jurusan). Jurusan tanpa baris tahap 4
+#           memakai 3 pernyataan umum yang dibuat otomatis oleh program.
+Q001;1;B01;Menjelaskan pelajaran ke teman yang belum paham.
+Q002;1;B01;Membimbing adik atau anak-anak belajar.
+Q003;1;B01;Memikirkan cara mengajar yang lebih menyenangkan.
+Q004;1;B02;Menggambar, mendesain poster, atau mengedit video.
+Q005;1;B02;Bermain musik, menari, atau berakting.
+Q006;1;B02;Menata ruangan atau memilih kombinasi warna.
+Q007;1;B03;Membaca novel atau menulis cerita.
+Q008;1;B03;Belajar bahasa asing.
+Q009;1;B03;Membaca tentang sejarah, filsafat, atau budaya daerah lain.
+Q010;1;B04;Memahami kenapa orang berperilaku tertentu.
+Q011;1;B04;Mengikuti berita politik atau masalah sosial.
+Q012;1;B04;Berbicara di depan umum atau membuat konten informasi.
+Q013;1;B05;Menjual barang atau membuat usaha kecil.
+Q014;1;B05;Mengatur dan mencatat keuangan.
+Q015;1;B05;Berdebat atau membela pendapat dengan alasan kuat.
+Q016;1;B06;Mencari tahu kenapa suatu kejadian alam bisa terjadi.
+Q017;1;B06;Mengerjakan soal hitungan yang rumit sampai tuntas.
+Q018;1;B06;Melakukan percobaan untuk membuktikan dugaan.
+Q019;1;B07;Membuat program, aplikasi, atau game.
+Q020;1;B07;Mengutak-atik pengaturan komputer, HP, atau jaringan.
+Q021;1;B07;Mencari pola dari data atau memecahkan teka-teki logika.
+Q022;1;B08;Membongkar alat untuk tahu cara kerjanya.
+Q023;1;B08;Merancang bangunan, mesin, atau rangkaian listrik.
+Q024;1;B08;Merakit sesuatu dari nol sampai bisa dipakai.
+Q025;1;B09;Menanam dan merawat tanaman atau hewan.
+Q026;1;B09;Ikut kegiatan menjaga alam, misalnya bersih pantai.
+Q027;1;B09;Mencari cara agar pangan cukup untuk semua orang.
+Q028;1;B10;Mempelajari cara kerja tubuh manusia.
+Q029;1;B10;Merawat orang yang sedang sakit.
+Q030;1;B10;Membaca tentang obat, gizi, atau penyakit.
+Q031;1;B11;Melayani tamu atau membantu orang yang datang dari jauh.
+Q032;1;B11;Berolahraga atau melatih orang lain berolahraga.
+Q033;1;B11;Mengatur perjalanan, jadwal, atau pengiriman barang.
+Q034;2;R;Saya lebih suka praktik langsung daripada membaca teori.
+Q035;2;R;Saya senang memperbaiki barang yang rusak.
+Q036;2;R;Saya suka bekerja dengan alat, mesin, atau tanaman.
+Q037;2;R;Saya lebih nyaman bekerja di lapangan daripada di depan banyak orang.
+Q038;2;I;Saya penasaran mencari tahu alasan di balik sesuatu.
+Q039;2;I;Saya betah memikirkan satu soal sulit sampai lama.
+Q040;2;I;Saya suka membaca atau menonton hal-hal ilmiah.
+Q041;2;I;Saya senang memeriksa data atau fakta sebelum percaya.
+Q042;2;A;Saya punya banyak ide yang berbeda dari orang lain.
+Q043;2;A;Saya kurang nyaman jika semua harus mengikuti aturan.
+Q044;2;A;Saya suka mengekspresikan diri lewat gambar, tulisan, atau musik.
+Q045;2;A;Saya peka terhadap keindahan, warna, atau suara.
+Q046;2;S;Teman sering datang kepada saya untuk bercerita.
+Q047;2;S;Saya merasa senang jika bisa membantu orang lain.
+Q048;2;S;Saya sabar menjelaskan sesuatu kepada orang lain.
+Q049;2;S;Saya lebih suka bekerja dalam tim daripada sendirian.
+Q050;2;E;Saya sering menjadi ketua dalam kerja kelompok.
+Q051;2;E;Saya pandai meyakinkan orang agar setuju dengan saya.
+Q052;2;E;Saya berani mengambil risiko untuk mencapai target.
+Q053;2;E;Saya suka bersaing dan ingin menang.
+Q054;2;C;Saya selalu membuat daftar atau jadwal sebelum bekerja.
+Q055;2;C;Saya teliti dan jarang salah dalam mencatat.
+Q056;2;C;Saya suka pekerjaan yang aturannya jelas.
+Q057;2;C;Saya senang merapikan data, file, atau barang.
+Q058;3;P01;Saya senang melihat orang lain berhasil memahami sesuatu karena bantuan saya.
+Q059;3;P01;Saya tertarik pada cara anak-anak belajar dan bertumbuh.
+Q060;3;P02;Saya ingin menjadi guru untuk mata pelajaran yang saya kuasai.
+Q061;3;P02;Saya senang membuat ringkasan materi agar mudah dipahami teman.
+Q062;3;P03;Saya sering menggambar atau mendesain sesuatu di waktu luang.
+Q063;3;P03;Saya memperhatikan tampilan, bentuk, dan warna sebuah benda.
+Q064;3;P04;Saya senang tampil di depan penonton, misalnya bernyanyi, menari, atau berakting.
+Q065;3;P04;Saya rutin berlatih alat musik, tari, atau teater.
+Q066;3;P05;Saya suka membuat video, foto, atau animasi.
+Q067;3;P05;Saya penasaran bagaimana sebuah film atau iklan dibuat.
+Q068;3;P06;Saya senang mempelajari bahasa asing atau bahasa daerah.
+Q069;3;P06;Saya penasaran dengan asal-usul kata dan cara orang berbicara.
+Q070;3;P07;Saya suka membaca novel, puisi, atau cerita pendek.
+Q071;3;P07;Saya senang menulis cerita atau mengungkapkan ide lewat tulisan.
+Q072;3;P08;Saya senang membaca kisah masa lalu dan peristiwa sejarah.
+Q073;3;P08;Saya suka memikirkan pertanyaan besar tentang hidup dan kebenaran.
+Q074;3;P09;Saya ingin mendalami ajaran agama secara ilmiah.
+Q075;3;P09;Saya senang berdiskusi tentang nilai, moral, dan keyakinan.
+Q076;3;P10;Saya tertarik pada budaya dan kebiasaan negara atau daerah lain.
+Q077;3;P10;Saya senang membandingkan cara hidup masyarakat yang berbeda.
+Q078;3;P11;Saya sering bertanya-tanya kenapa seseorang bertindak atau merasa tertentu.
+Q079;3;P11;Saya ingin membantu orang memahami perasaan dan pikirannya.
+Q080;3;P12;Saya tertarik meneliti kehidupan sebuah kelompok masyarakat.
+Q081;3;P12;Saya peka terhadap masalah sosial di sekitar saya.
+Q082;3;P13;Saya mengikuti berita politik, pemilu, atau hubungan antarnegara.
+Q083;3;P13;Saya ingin ikut membuat kebijakan yang berguna untuk masyarakat.
+Q084;3;P14;Saya penasaran kenapa harga barang bisa naik dan turun.
+Q085;3;P14;Saya tertarik pada cara negara mengatur uang dan pembangunan.
+Q086;3;P15;Saya senang membaca peta dan mengenal wilayah lain.
+Q087;3;P15;Saya tertarik pada persebaran penduduk dan perkembangan kota.
+Q088;3;P16;Saya senang menyampaikan informasi kepada banyak orang.
+Q089;3;P16;Saya suka menulis berita, membuat konten, atau berbicara di depan umum.
+Q090;3;P17;Saya teliti saat menghitung dan mencatat uang.
+Q091;3;P17;Saya tertarik pada laporan keuangan, pajak, atau perbankan.
+Q092;3;P18;Saya punya ide usaha dan ingin menjalankannya.
+Q093;3;P18;Saya senang mengatur orang dan rencana agar target tercapai.
+Q094;3;P19;Saya peduli pada keadilan dan aturan yang berlaku.
+Q095;3;P19;Saya senang berdebat dengan alasan dan bukti yang kuat.
+Q096;3;P20;Saya penasaran dengan cara kerja makhluk hidup, dari sel sampai ekosistem.
+Q097;3;P20;Saya senang melakukan pengamatan atau percobaan di laboratorium.
+Q098;3;P21;Saya peduli pada masalah sampah, polusi, dan perubahan iklim.
+Q099;3;P21;Saya ingin meneliti cara menjaga alam tetap lestari.
+Q100;3;P22;Saya senang memahami hukum-hukum alam lewat rumus dan percobaan.
+Q101;3;P22;Saya penasaran dengan isi bumi, reaksi kimia, atau benda-benda di luar angkasa.
+Q102;3;P23;Saya menikmati soal matematika yang menantang.
+Q103;3;P23;Saya senang mengolah angka dan data menjadi kesimpulan.
+Q104;3;P24;Saya senang memecahkan masalah dengan bantuan komputer.
+Q105;3;P24;Saya ingin membuat aplikasi atau sistem yang dipakai banyak orang.
+Q106;3;P25;Saya senang melihat dan merancang bangunan, jembatan, atau jalan.
+Q107;3;P25;Saya tertarik menata sebuah kota agar nyaman ditinggali.
+Q108;3;P26;Saya senang membongkar dan memperbaiki mesin atau alat listrik.
+Q109;3;P26;Saya tertarik pada cara pabrik bekerja dengan efisien.
+Q110;3;P27;Saya tertarik pada cara bahan mentah diolah menjadi produk.
+Q111;3;P27;Saya penasaran dengan sumber energi seperti minyak, gas, atau tenaga surya.
+Q112;3;P28;Saya kagum pada pesawat, kapal, atau alat kesehatan canggih.
+Q113;3;P28;Saya ingin merancang kendaraan atau alat yang rumit.
+Q114;3;P29;Saya penasaran bagaimana makanan kemasan dibuat dan dijaga keamanannya.
+Q115;3;P29;Saya tertarik pada proses produksi di pabrik.
+Q116;3;P30;Saya senang merawat tanaman atau hewan ternak.
+Q117;3;P30;Saya ingin membantu petani mendapat hasil panen yang lebih baik.
+Q118;3;P31;Saya senang berada di alam terbuka seperti hutan atau gunung.
+Q119;3;P31;Saya peduli pada pelestarian hutan dan satwa liar.
+Q120;3;P32;Saya tertarik pada kehidupan di laut, sungai, atau danau.
+Q121;3;P32;Saya ingin mengembangkan budidaya ikan atau hasil laut.
+Q122;3;P33;Saya sayang binatang dan ingin merawat yang sakit.
+Q123;3;P33;Saya penasaran dengan penyakit pada hewan dan cara mengobatinya.
+Q124;3;P34;Saya siap belajar keras dalam waktu lama untuk menolong pasien.
+Q125;3;P34;Saya tertarik mendiagnosis penyakit dan menentukan pengobatannya.
+Q126;3;P35;Saya sabar merawat orang yang sakit atau membutuhkan bantuan.
+Q127;3;P35;Saya tertarik mendampingi ibu hamil dan bayi.
+Q128;3;P36;Saya penasaran bagaimana obat dibuat dan bekerja di tubuh.
+Q129;3;P36;Saya teliti saat menakar dan mencampur bahan.
+Q130;3;P37;Saya ingin mencegah penyakit di lingkungan masyarakat.
+Q131;3;P37;Saya tertarik pada makanan sehat dan kebutuhan gizi.
+Q132;3;P38;Saya tertarik pada pemeriksaan laboratorium atau alat medis.
+Q133;3;P38;Saya ingin membantu pemulihan pasien setelah cedera.
+Q134;3;P39;Saya ingin membantu orang yang kesulitan ekonomi atau sosial.
+Q135;3;P39;Saya tertarik bekerja di lembaga sosial atau komunitas.
+Q136;3;P40;Saya senang melayani tamu dan membuat mereka nyaman.
+Q137;3;P40;Saya suka mengenalkan tempat wisata atau memasak untuk orang lain.
+Q138;3;P41;Saya rutin berolahraga dan ingin berprestasi.
+Q139;3;P41;Saya senang melatih atau menyemangati orang lain berolahraga.
+Q140;3;P42;Saya senang mengatur rute, jadwal, atau pengiriman barang.
+Q141;3;P42;Saya tertarik bekerja di pelabuhan, bandara, atau kapal.
+Q142;3;P43;Saya peduli pada keamanan dan ketertiban masyarakat.
+Q143;3;P43;Saya tertarik meneliti penyebab kejahatan dan cara mencegahnya.
+Q144;4;J169;Saya penasaran bagaimana komputer bekerja di balik layar.
+Q145;4;J169;Saya senang memecahkan soal logika seperti soal olimpiade.
+Q146;4;J169;Saya ingin membuat program yang berjalan lebih cepat dan efisien.
+Q147;4;J170;Saya suka membuat aplikasi yang dipakai orang lain.
+Q148;4;J170;Saya senang mengerjakan proyek bersama tim.
+Q149;4;J170;Saya peduli pada tampilan dan kemudahan pakai sebuah aplikasi.
+Q150;4;J171;Saya tertarik bagaimana teknologi membantu bisnis atau kantor.
+Q151;4;J171;Saya suka mencari cara agar alur kerja menjadi lebih cepat.
+Q152;4;J171;Saya lebih suka menjadi penghubung antara orang bisnis dan programmer.
+Q153;4;J172;Saya senang mencari pola dari tabel atau grafik.
+Q154;4;J172;Saya suka pelajaran statistika dan peluang.
+Q155;4;J172;Saya penasaran memprediksi sesuatu dari data.
+Q156;4;J173;Saya penasaran bagaimana hacker membobol sebuah sistem.
+Q157;4;J173;Saya suka teka-teki dan memecahkan kode rahasia.
+Q158;4;J173;Saya peduli pada perlindungan data pribadi orang lain.
+Q159;4;J174;Saya penasaran bagaimana komputer bisa belajar sendiri.
+Q160;4;J174;Saya tidak takut matematika lanjutan seperti matriks dan peluang.
+Q161;4;J174;Saya tertarik membuat mesin yang bisa mengenali gambar atau suara.
+Q162;4;J175;Saya suka merakit komputer atau mengatur jaringan WiFi.
+Q163;4;J175;Saya senang memperbaiki perangkat yang rusak.
+Q164;4;J175;Saya penasaran bagaimana internet bisa sampai ke HP.

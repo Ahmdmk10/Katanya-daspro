@@ -1,0 +1,11 @@
+# hasil compile Free Pascal
+*.ppu
+*.o
+*.exe
+TesMinatBakat
+
+# file sistem Mac
+.DS_Store
+
+# hasil tes asli berisi nama orang
+data/riwayat.txt

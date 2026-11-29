@@ -1,0 +1,120 @@
+# kode;kode peminatan;nama;mapel pendukung;kode RIASEC
+J101;P01;PGSD;IND,MAT;SAE
+J102;P01;PG-PAUD;IND,SENI;SAE
+J103;P01;Bimbingan dan Konseling;IND,SOS;SIA
+J104;P01;Teknologi Pendidikan;ING,MAT;SIC
+J105;P02;Pendidikan Matematika;MAT;SIC
+J106;P02;Pendidikan Biologi;BIO;SIR
+J107;P02;Pendidikan Bahasa Inggris;ING,IND;SAE
+J108;P02;Pendidikan Jasmani (PJOK);PJOK;SRE
+J109;P03;Seni Rupa Murni;SENI;ARI
+J110;P03;Desain Komunikasi Visual;SENI,ING;AER
+J111;P03;Desain Produk;SENI,FIS;ARE
+J112;P03;Desain Interior;SENI,MAT;AER
+J113;P04;Musik;SENI;ASE
+J114;P04;Tari;SENI,PJOK;ASR
+J115;P04;Teater;SENI,IND;ASE
+J116;P05;Film dan Televisi;SENI,IND;AES
+J117;P05;Animasi;SENI,MAT;ARI
+J118;P05;Fotografi;SENI;ARE
+J119;P06;Linguistik;IND,ING;IAS
+J120;P06;Sastra Inggris;ING;ASI
+J121;P06;Sastra Jepang;ING,IND;ASI
+J122;P06;Sastra Arab;IND;ASI
+J123;P07;Sastra Indonesia;IND;ASI
+J124;P07;Sastra Daerah;IND,SEJ;ASI
+J125;P08;Ilmu Sejarah;SEJ,IND;IAS
+J126;P08;Filsafat;IND,SOS;IAS
+J127;P08;Arkeologi;SEJ,GEO;IRA
+J128;P09;Ilmu Al-Qur'an dan Tafsir;IND;SAI
+J129;P09;Studi Agama-Agama;SOS,IND;SIA
+J130;P09;Teologi;IND;SAI
+J131;P10;Kajian Budaya;SOS,IND;AIS
+J132;P11;Psikologi;BIO,SOS;SIA
+J133;P12;Sosiologi;SOS;SIE
+J134;P12;Antropologi;SOS,SEJ;ISA
+J135;P13;Ilmu Politik;SOS,SEJ;ESI
+J136;P13;Hubungan Internasional;ING,SOS;ESA
+J137;P13;Ilmu Pemerintahan;SOS;ECS
+J138;P13;Administrasi Publik;SOS,EKO;ECS
+J139;P14;Ilmu Ekonomi;EKO,MAT;ICE
+J140;P14;Ekonomi Pembangunan;EKO,GEO;IES
+J141;P14;Ekonomi Syariah;EKO;ECS
+J142;P15;Geografi;GEO;IRS
+J143;P15;Pembangunan Wilayah;GEO,EKO;IES
+J144;P16;Ilmu Komunikasi;IND,SOS;SEA
+J145;P16;Jurnalistik;IND;AES
+J146;P16;Hubungan Masyarakat;IND,ING;ESA
+J147;P16;Ilmu Perpustakaan;IND;CSI
+J148;P17;Akuntansi;EKO,MAT;CEI
+J149;P17;Perpajakan;EKO,MAT;CEI
+J150;P17;Keuangan dan Perbankan;EKO,MAT;ECI
+J151;P18;Manajemen;EKO;ESC
+J152;P18;Administrasi Bisnis;EKO,IND;ECS
+J153;P18;Bisnis Digital;EKO,MAT;EIC
+J154;P18;Kewirausahaan;EKO;EAS
+J155;P19;Ilmu Hukum;IND,SOS;ESI
+J156;P20;Biologi;BIO;IRA
+J157;P20;Bioteknologi;BIO,KIM;IRC
+J158;P20;Mikrobiologi;BIO,KIM;IRC
+J159;P20;Biokimia;KIM,BIO;IRC
+J160;P21;Ilmu Lingkungan;BIO,GEO;IRS
+J161;P21;Meteorologi;FIS,MAT;IRC
+J162;P22;Fisika;FIS,MAT;IRC
+J163;P22;Kimia;KIM,MAT;IRC
+J164;P22;Geofisika;FIS,GEO;IRC
+J165;P22;Astronomi;FIS,MAT;IRA
+J166;P23;Matematika;MAT;ICA
+J167;P23;Statistika;MAT;CIR
+J168;P23;Aktuaria;MAT,EKO;CIE
+J169;P24;Teknik Informatika;MAT,FIS;IRC
+J170;P24;Rekayasa Perangkat Lunak;MAT,ING;IRA
+J171;P24;Sistem Informasi;MAT,EKO;CIE
+J172;P24;Sains Data;MAT;ICR
+J173;P24;Keamanan Siber;MAT,ING;IRC
+J174;P24;Kecerdasan Buatan;MAT,FIS;IRA
+J175;P24;Teknologi Informasi (Jaringan);FIS,MAT;RIC
+J176;P25;Teknik Sipil;MAT,FIS;RIC
+J177;P25;Arsitektur;MAT,SENI;AIR
+J178;P25;Perencanaan Wilayah dan Kota;GEO,MAT;IER
+J179;P26;Teknik Mesin;FIS,MAT;RIC
+J180;P26;Teknik Elektro;FIS,MAT;RIC
+J181;P26;Teknik Industri;MAT,EKO;IEC
+J182;P26;Mekatronika;FIS,MAT;RIC
+J183;P27;Teknik Kimia;KIM,MAT;IRC
+J184;P27;Teknik Pertambangan;FIS,KIM;RIE
+J185;P27;Teknik Perminyakan;FIS,KIM;RIE
+J186;P27;Teknik Lingkungan;KIM,BIO;IRS
+J187;P28;Teknik Dirgantara;FIS,MAT;RIC
+J188;P28;Teknik Perkapalan;FIS,MAT;RIC
+J189;P28;Teknik Biomedis;BIO,FIS;IRS
+J190;P29;Teknologi Pangan;KIM,BIO;IRC
+J191;P29;Teknologi Industri Pertanian;KIM,EKO;RIE
+J192;P30;Agroteknologi;BIO,KIM;RIC
+J193;P30;Agribisnis;EKO,BIO;ERC
+J194;P30;Peternakan;BIO;RIS
+J195;P31;Kehutanan;BIO,GEO;RIS
+J196;P32;Ilmu Kelautan;BIO,GEO;IRS
+J197;P32;Budidaya Perairan;BIO;RIS
+J198;P33;Kedokteran Hewan;BIO,KIM;IRS
+J199;P34;Pendidikan Dokter;BIO,KIM;ISR
+J200;P34;Kedokteran Gigi;BIO,KIM;ISR
+J201;P35;Keperawatan;BIO;SIR
+J202;P35;Kebidanan;BIO;SIR
+J203;P36;Farmasi;KIM,BIO;ICR
+J204;P37;Kesehatan Masyarakat;BIO,SOS;SIE
+J205;P37;Gizi;BIO,KIM;ISR
+J206;P38;Fisioterapi;BIO,PJOK;SRI
+J207;P38;Teknologi Laboratorium Medis;BIO,KIM;IRC
+J208;P38;Rekam Medis dan Informasi Kesehatan;BIO,MAT;CIS
+J209;P39;Kesejahteraan Sosial;SOS;SEA
+J210;P40;Pariwisata;ING,GEO;ESA
+J211;P40;Perhotelan;ING;ESC
+J212;P40;Tata Boga;SENI;ARE
+J213;P41;Ilmu Keolahragaan;PJOK,BIO;RSI
+J214;P41;Kepelatihan Olahraga;PJOK;SRE
+J215;P42;Logistik;MAT,EKO;CER
+J216;P42;Manajemen Transportasi;EKO,GEO;ECR
+J217;P42;Nautika;FIS,ING;RCE
+J218;P43;Kriminologi;SOS;ISE
+J219;P43;Ilmu Pertahanan;SOS,SEJ;ERS

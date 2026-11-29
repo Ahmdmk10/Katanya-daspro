@@ -1,0 +1,52 @@
+DATABASE TES MINAT, KEPRIBADIAN, DAN BAKAT (versi 5, dengan siswa gap year)
+==========================================================================
+
+Aturan umum untuk semua file:
+- Satu baris = satu data. Kolom dipisah tanda titik koma ( ; ).
+- Baris yang diawali tanda # adalah komentar, dilewati oleh program.
+- Baris kosong juga dilewati.
+- Simpan semua file di folder yang sama dengan program (.exe).
+- Kode RIASEC dan kode mapel ditulis huruf besar semua.
+
+FILE YANG DIBACA PROGRAM (6 file)
+---------------------------------
+1. bidang.txt       11 baris   kode;nama;deskripsi;kode RIASEC
+                               contoh: B07;Teknologi Informasi;Membuat aplikasi...;ICR
+
+2. peminatan.txt    43 baris   kode;kode bidang;nama
+                               contoh: P24;B07;Komputer dan Informatika
+                               kode bidang menunjuk ke kolom 1 bidang.txt
+
+3. jurusan.txt     119 baris   kode;kode peminatan;nama;mapel pendukung;kode RIASEC
+                               contoh: J173;P24;Keamanan Siber;MAT,ING;IRC
+                               mapel pendukung dipisah koma, kodenya dari mapel.txt
+
+4. pertanyaan.txt  164 baris   kode;tahap;kode induk;teks
+                               tahap 1 = kegiatan Tes Minat   (induk = kode bidang, 3 per bidang = 33)
+                               tahap 2 = kepribadian          (induk = huruf R/I/A/S/E/C, 4 per huruf = 24)
+                               tahap 3 = peminatan            (induk = kode peminatan, 2 per peminatan)
+                               tahap 4 = pendalaman jurusan   (induk = kode jurusan, 3 per jurusan)
+                               Jurusan tanpa baris tahap 4 memakai 3 pernyataan umum buatan program.
+
+5. mapel.txt        12 baris   kode;nama;kelompok
+   (BARU)                      kelompok = UMUM, IPA, atau IPS
+                               UMUM selalu ditanyakan. IPA/IPS ditanyakan sesuai jurusan SMA
+                               atau pilihan mapel di Kurikulum Merdeka.
+
+6. riasec.txt        6 baris   huruf;nama;arti
+   (BARU)                      urutan baris harus R, I, A, S, E, C
+
+FILE YANG DITULIS PROGRAM (1 file)
+----------------------------------
+7. riwayat.txt     dibuat otomatis saat tes selesai (Append jika sudah ada, Rewrite jika belum)
+                   tanggal;nama;sekolah (jurusan SMA);status;jalur;kode kepribadian;keyakinan;rapor;daftar jurusan
+                   daftar jurusan: Nama=skor dipisah tanda |
+                   status : "Kelas 12" / "Baru lulus" / "Gap year 3 tahun"
+                   rapor  : "Rapor ada" / "Tanpa rapor"
+                   Lihat riwayat_contoh.txt untuk contoh isinya (hasil uji coba 6 siswa).
+
+HUBUNGAN ANTAR FILE
+-------------------
+bidang.txt (B07) <-- peminatan.txt (P24;B07) <-- jurusan.txt (J173;P24)
+jurusan.txt kolom 4 (MAT,ING) --> mapel.txt kolom 1
+pertanyaan.txt kolom 3 --> bidang / huruf RIASEC / peminatan / jurusan, tergantung tahap

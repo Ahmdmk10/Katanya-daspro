@@ -1,0 +1,44 @@
+# kode;kode bidang;nama
+P01;B01;Ilmu Pendidikan
+P02;B01;Pendidikan Bidang Studi
+P03;B02;Seni Rupa dan Desain
+P04;B02;Seni Pertunjukan
+P05;B02;Film, Animasi, dan Media Kreatif
+P06;B03;Bahasa dan Linguistik
+P07;B03;Sastra dan Penulisan
+P08;B03;Sejarah, Filsafat, dan Arkeologi
+P09;B03;Agama dan Teologi
+P10;B03;Kajian Budaya dan Kawasan
+P11;B04;Psikologi
+P12;B04;Sosiologi dan Antropologi
+P13;B04;Politik dan Pemerintahan
+P14;B04;Ekonomi
+P15;B04;Geografi Manusia dan Kependudukan
+P16;B04;Komunikasi, Jurnalistik, dan Informasi
+P17;B05;Akuntansi dan Keuangan
+P18;B05;Manajemen dan Bisnis
+P19;B05;Hukum
+P20;B06;Biologi dan Ilmu Hayati
+P21;B06;Ilmu Lingkungan
+P22;B06;Fisika, Kimia, dan Ilmu Bumi
+P23;B06;Matematika dan Statistika
+P24;B07;Komputer dan Informatika
+P25;B08;Sipil, Arsitektur, dan Perencanaan
+P26;B08;Mesin, Elektro, dan Industri
+P27;B08;Kimia, Material, Tambang, dan Energi
+P28;B08;Dirgantara, Perkapalan, dan Biomedis
+P29;B08;Teknologi Pangan dan Manufaktur
+P30;B09;Pertanian dan Peternakan
+P31;B09;Kehutanan
+P32;B09;Perikanan dan Kelautan
+P33;B09;Kedokteran Hewan
+P34;B10;Kedokteran dan Kedokteran Gigi
+P35;B10;Keperawatan dan Kebidanan
+P36;B10;Farmasi
+P37;B10;Kesehatan Masyarakat dan Gizi
+P38;B10;Kesehatan Terapan
+P39;B10;Kesejahteraan Sosial
+P40;B11;Pariwisata dan Perhotelan
+P41;B11;Olahraga
+P42;B11;Transportasi dan Logistik
+P43;B11;Keamanan dan Pertahanan

@@ -1,0 +1,12 @@
+# kode;nama;deskripsi;kode RIASEC
+B01;Pendidikan;Mengajar, membimbing, dan membantu orang lain belajar;SAE
+B02;Seni;Menggambar, mendesain, bermusik, berakting, atau membuat film;AER
+B03;Humaniora;Bahasa, sastra, sejarah, filsafat, agama, dan budaya;AIS
+B04;Sosial dan Komunikasi;Perilaku manusia, masyarakat, politik, ekonomi, dan media;SEA
+B05;Bisnis dan Hukum;Usaha, keuangan, akuntansi, manajemen, dan hukum;ECS
+B06;Sains dan Matematika;Biologi, fisika, kimia, lingkungan, matematika, dan statistika;IRC
+B07;Teknologi Informasi;Membuat aplikasi, mengolah data, dan menjaga keamanan sistem;ICR
+B08;Teknik dan Konstruksi;Merancang dan membangun bangunan, mesin, listrik, dan energi;RIC
+B09;Pertanian dan Kelautan;Tanaman, hewan, hutan, laut, dan pangan;RIS
+B10;Kesehatan dan Kesejahteraan;Merawat, mengobati, menjaga kesehatan, dan membantu masyarakat;ISR
+B11;Layanan dan Jasa;Pariwisata, perhotelan, olahraga, transportasi, dan keamanan;SER

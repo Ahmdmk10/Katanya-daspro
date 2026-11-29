@@ -1,0 +1,8 @@
+# tanggal;nama;sekolah (jurusan SMA);status;jalur;kode kepribadian;keyakinan;rapor;jurusan1=skor|jurusan2=skor|...
+# file ini dibuat otomatis oleh program. Contoh di bawah adalah hasil uji coba.
+22-11-2026;Bima;SMA Contoh (tanpa rapor);Gap year 3 tahun;A;IRC;Sedang;Tanpa rapor;Keamanan Siber=4.48|Sains Data=4.27|Statistika=3.82|Teknik Informatika=3.48|Teknologi Informasi (Jaringan)=3.45
+22-11-2026;Doni;SMA Contoh (tanpa rapor);Gap year 2 tahun;B;SAE;Rendah;Tanpa rapor;Psikologi=4.01|PGSD=3.89|PG-PAUD=3.63|Bimbingan dan Konseling=3.48|Teknologi Pendidikan=3.32
+22-11-2026;Tika;SMA Contoh (IPA);Gap year 4 tahun;A;IRC;Tinggi;Rapor ada;Keamanan Siber=4.41|Sains Data=4.30|Statistika=3.96|Teknik Informatika=3.63|Matematika=3.61
+22-11-2026;Rina;SMA Contoh (IPA);Kelas 12;A;IRC;Tinggi;Rapor ada;Keamanan Siber=4.41|Sains Data=4.30|Statistika=3.96|Teknik Informatika=3.63|Matematika=3.61
+22-11-2026;Dimas;SMA Contoh (IPS);Kelas 12;B;SAE;Sedang;Rapor ada;Psikologi=3.98|PGSD=3.87|PG-PAUD=3.74|Bimbingan dan Konseling=3.61|Teknologi Pendidikan=3.37
+22-11-2026;Sari;SMA Contoh (Kurikulum Merdeka);Kelas 12;B;ISR;Sedang;Rapor ada;Pendidikan Dokter=4.09|Kedokteran Gigi=3.79|Sains Data=3.71|Keamanan Siber=3.70|Teknik Informatika=3.67

@@ -1,0 +1,8 @@
+# huruf;nama;arti
+# urutan baris = urutan R, I, A, S, E, C (dipakai untuk mencari posisi huruf)
+R;Realistic;praktis, suka bekerja dengan alat dan benda nyata
+I;Investigative;pemikir, suka menganalisis dan memecahkan masalah
+A;Artistic;kreatif, suka berekspresi dan mencipta
+S;Social;penolong, suka membantu dan bekerja dengan orang
+E;Enterprising;pemimpin, suka memimpin dan meyakinkan orang
+C;Conventional;teratur, suka data, aturan, dan kerapian

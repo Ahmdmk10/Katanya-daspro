@@ -1,0 +1,15 @@
+# kode;nama;kelompok
+# kelompok UMUM = dipelajari semua siswa
+# kelompok IPA / IPS = hanya untuk jurusan SMA itu, atau mapel pilihan di Kurikulum Merdeka
+MAT;Matematika;UMUM
+FIS;Fisika;IPA
+KIM;Kimia;IPA
+BIO;Biologi;IPA
+IND;Bahasa Indonesia;UMUM
+ING;Bahasa Inggris;UMUM
+EKO;Ekonomi;IPS
+SOS;Sosiologi;IPS
+GEO;Geografi;IPS
+SEJ;Sejarah;UMUM
+SENI;Seni Budaya;UMUM
+PJOK;PJOK;UMUM
